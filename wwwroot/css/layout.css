@@ -460,6 +460,22 @@ html[data-theme='light'] .theme-toggle-to-dark {
   font-family: var(--font-mono);
 }
 
+.inline-icon,
+.contact-icon,
+.button-icon {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+  flex: 0 0 auto;
+}
+
+.inline-icon {
+  width: 1rem;
+  height: 1rem;
+}
+
 .hero-tagline {
   font-size: 1.05rem;
   color: var(--fg-secondary);
@@ -496,6 +512,17 @@ html[data-theme='light'] .theme-toggle-to-dark {
   transition: all 250ms var(--ease-out);
   font-family: var(--font-body);
   -webkit-tap-highlight-color: transparent;
+}
+
+.contact-icon {
+  width: 1.05rem;
+  height: 1.05rem;
+  color: var(--accent);
+}
+
+.button-icon {
+  width: 1.1rem;
+  height: 1.1rem;
 }
 
 .contact-chip:hover {
